@@ -65,13 +65,14 @@ No pull request to this repository is needed.
 2. Add `PLUGIN_OVERVIEW.md` beside `package.json` if the plugin needs a long-form description.
 3. Run `bb plugin publish --check` in the plugin directory.
    It runs the crawler's checks locally.
+   Older BB versions do not have this command; the steps on <https://getbb.app/marketplace/publish> work without it.
 4. Opt in and release:
    - **GitHub:** add the topic `bb-plugin` to a public repository, then push a release tag.
      A plugin at the repository root uses tags like `v1.2.3`.
      A plugin in a subdirectory listed in `.bb/plugins.json` uses tags like `<directory name>/v1.2.3`, for example `notes/v1.2.3`.
    - **npm:** add the keyword `bb-plugin` to `keywords`, then run `npm publish`.
      The overview, the icon, and the screenshots must be in the package, so list them in `files`.
-5. Wait for the next crawl, at most 30 minutes, and check the plugin's verdict in [report.json](https://getbb.app/marketplace/v1/index/v1/report.json).
+5. Wait for the next crawl and check the plugin's verdict in [report.json](https://getbb.app/marketplace/v1/index/v1/report.json).
 
 The crawler reads all listing data from the newest release, never from the default branch.
 A new release updates the listing.
@@ -143,6 +144,12 @@ Maintainers remove a listing by adding its source to `blocked.json`.
 
 The files in `entries/` are the listings from before the crawler.
 They stay published in both documents.
+
+**This repository no longer accepts new entries by pull request.**
+A pull request that adds a file under `entries/` is closed automatically with the steps in [Get listed](#get-listed).
+A pull request can still edit or remove an existing entry.
+CI accepts it only when its author is the entry's `author.github` on `main` or a maintainer of this repository.
+
 A legacy entry uses the fields of the v2 schema.
 
 1. Make the file name equal to the entry `id`.
@@ -343,7 +350,7 @@ POSTHOG_API_KEY=… POSTHOG_PROJECT_ID=… node scripts/build-stats.mjs --print
 
 ## Local validation
 
-Run these commands before you open a pull request to this repository:
+Run these commands before you open a pull request that changes an existing entry:
 
 ```sh
 npm ci
