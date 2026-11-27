@@ -7,7 +7,8 @@
   },
   "screenshots": [
     "./screenshots/downshift/models.jpg",
-    "./screenshots/downshift/downshift-on.jpg"
+    "./screenshots/downshift/downshift-on.jpg",
+    "./screenshots/downshift/unavailable.jpg"
   ],
   "overview": "./overview/downshift.md",
   "tags": [
@@ -26,7 +27,7 @@
   "source": {
     "git": {
       "url": "https://github.com/beaverbeard/bb-plugin-downshift.git",
-      "ref": "v0.1.0-rc.7"
+      "ref": "v0.1.0-rc.8"
     }
   }
 }
