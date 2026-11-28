@@ -1,9 +1,9 @@
 {
   "id": "code-mode",
   "displayName": "Code Mode",
-  "description": "Run the Claude Code threads you choose in Claude Code's experimental Code Mode, one thread at a time, with no bb restart. Send in Code Mode and Send without Code Mode in the new-thread composer's Send menu set the mode for that thread. The plugin's settings choose which projects start new Claude Code threads in Code Mode, on which machines, and what threads started by agents and plugins do. The choice is fixed from a thread's first message, so resumes and forks keep it, and a Code Mode thread says so in its thread menu and with a Code badge in the thread list. Requires bb 0.50 or later on macOS or Linux and a model that supports Code Mode, such as Opus 5.5, Sonnet 5.5 or Fable 5.2; it uses bb's experimental plugin APIs and Claude Code's experimental Code Mode, and either can change.",
+  "description": "Run the Claude Code threads you choose in Claude Code's experimental Code Mode, one thread at a time, with no bb restart. A </> button in the New thread composer's toolbar shows whether the next thread in the selected project starts in Code Mode: it starts from the project's default, a click sets your own choice for that project, and where Code Mode can't apply it is disabled and its tooltip says why. The plugin's settings choose which projects start new Claude Code threads in Code Mode, on which machines, and what threads started by agents and plugins do; agents can start a Code Mode thread with bb code-mode spawn, and get a skill that explains it. The choice is fixed from a thread's first message, so resumes and forks keep it, and a Code Mode thread shows a Code Mode pill above its composer, a Code badge in the thread list and a line in its thread menu. Requires bb 0.50 or later on macOS or Linux and a model that supports Code Mode, such as Opus 5.5, Sonnet 5.5, Haiku 5.5 or Fable 5.2; it uses bb's experimental plugin APIs and Claude Code's experimental Code Mode, and either can change. The toolbar button, the pill and the spawn command are adapted from JonniK's Claude Code Mode plugin (MIT).",
   "icon": "Code",
-  "tags": ["claude-code", "code-mode", "experimental", "composer", "send-menu", "per-thread", "per-project", "opus", "sonnet"],
+  "tags": ["claude-code", "code-mode", "experimental", "composer", "toolbar", "per-thread", "per-project", "opus", "sonnet", "haiku"],
   "author": {
     "name": "Gustavo Ambrozio",
     "github": "gpambrozio",
@@ -11,8 +11,9 @@
   },
   "category": "agents-and-providers",
   "screenshots": [
-    "./screenshots/code-mode/send-in-code-mode.webp",
-    "./screenshots/code-mode/send-menu-light.png",
+    "./screenshots/code-mode/toolbar-toggle-on-light.png",
+    "./screenshots/code-mode/toolbar-toggle-disabled-light.png",
+    "./screenshots/code-mode/thread-pill-light.png",
     "./screenshots/code-mode/settings-light.png",
     "./screenshots/code-mode/thread-menu-light.png"
   ],
