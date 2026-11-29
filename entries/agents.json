@@ -1,0 +1,19 @@
+{
+  "id": "agents",
+  "displayName": "Front Desk Agents",
+  "description": "Gives each long-running topic one chat, while background threads do the work. Write or dictate; the agent replies in a line, starts workers on Claude Code, Codex, Grok, Gemini or any other provider you have in BB, and posts each result back as a card with its tables, charts and files. Each agent keeps its own memory and runs routines by itself: on a schedule, once later, or when one of your threads fails. Every message and worker is a normal BB thread on your provider's quota; shared memory is off unless you turn it on.",
+  "icon": "Bot",
+  "tags": ["agents", "front-desk", "background-workers", "routines", "memory", "delegation", "assistant", "voice", "chat"],
+  "author": {"name": "Denis Moskalets", "github": "denya", "url": "https://github.com/denya"},
+  "category": "agents-and-providers",
+  "source": {"git": {"url": "https://github.com/denya/bb-plugin-agents.git", "range": "^0.2.0"}},
+  "screenshots": [
+    "./screenshots/agents/hero.png",
+    "./screenshots/agents/chat-chart.png",
+    "./screenshots/agents/routines.png",
+    "./screenshots/agents/starred.png",
+    "./screenshots/agents/phone.png",
+    "./screenshots/agents/presets.png"
+  ],
+  "overview": "./overview/agents.md"
+}
