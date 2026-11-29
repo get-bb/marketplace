@@ -1,0 +1,41 @@
+{
+  "id": "antigravity-pool",
+  "displayName": "Antigravity Pool",
+  "description": "Run BB threads on Google Antigravity models through your BB server without a local VPN on client machines. Pool multiple Google accounts with OAuth credentials stored on the server, keep active sessions pinned for prompt caching, and fail over on HTTP 429 or exhausted 5-hour and weekly quotas. Hold turns open across background commands and subagents, auto-retry mid-turn 401 token expirations, and route dangerous subagent commands to BB approval prompts via PreToolUse hooks. Track aggregated 5-hour and weekly quota windows for Gemini and Claude/GPT directly in Settings → Provider usage. Requires the Google Antigravity CLI (`agy`) installed on target hosts and at least one Google account with Antigravity access.",
+  "icon": {
+    "url": "./icons/antigravity-pool-ef068db2.svg"
+  },
+  "screenshots": [
+    "./screenshots/antigravity-pool/settings-pool.png",
+    "./screenshots/antigravity-pool/model-picker.png",
+    "./screenshots/antigravity-pool/usage.png"
+  ],
+  "overview": "./overview/antigravity-pool.md",
+  "tags": [
+    "antigravity",
+    "agy",
+    "acp",
+    "gemini",
+    "claude",
+    "google",
+    "account-pool",
+    "server-relay",
+    "quotas",
+    "failover"
+  ],
+  "author": {
+    "name": "Polza.AI",
+    "github": "dddoker",
+    "url": "https://polza.ai"
+  },
+  "category": "agents-and-providers",
+  "secondaryCategories": [
+    "token-usage-and-limits"
+  ],
+  "source": {
+    "git": {
+      "url": "https://github.com/polza-ai/bb-plugin-antigravity.git",
+      "range": "^0.2.4"
+    }
+  }
+}
