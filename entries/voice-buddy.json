@@ -1,0 +1,40 @@
+{
+  "id": "voice-buddy",
+  "displayName": "BB Voice Buddy",
+  "description": "Talk aloud with any BB coding agent inside a full-duplex voice overlay with live captions and barge-in interruption. Starts right away using BB's built-in transcription and browser speech, or connects to Google Gemini Live (~0.4s native audio with background BB task delegation), OpenAI, ElevenLabs, Yandex SpeechKit, and Google Cloud. Requires microphone access in a secure browser or desktop context; cloud engines use your own API keys stored on the BB server.",
+  "icon": {
+    "url": "./icons/voice-buddy-7aa6e48a.svg"
+  },
+  "screenshots": [
+    "./screenshots/voice-buddy/voice-overlay.png",
+    "./screenshots/voice-buddy/guided-setup.png"
+  ],
+  "overview": "./overview/voice-buddy.md",
+  "tags": [
+    "voice",
+    "gemini-live",
+    "speech-to-text",
+    "text-to-speech",
+    "elevenlabs",
+    "openai",
+    "yandex-speechkit",
+    "hands-free",
+    "audio"
+  ],
+  "author": {
+    "name": "Maxim",
+    "github": "docomoz",
+    "url": "https://github.com/docomoz"
+  },
+  "category": "thread-content",
+  "secondaryCategories": [
+    "agents-and-providers",
+    "utilities"
+  ],
+  "source": {
+    "git": {
+      "url": "https://github.com/docomoz/bb-plugin-voice-buddy.git",
+      "range": "^0.1.0"
+    }
+  }
+}
