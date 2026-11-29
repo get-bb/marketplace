@@ -1,0 +1,38 @@
+{
+  "id": "token-limiter",
+  "displayName": "Token Limiter",
+  "description": "Track usage and stop agents at your context and subscription thresholds. Compare Claude Code, Codex and OpenCode threads using your provider accounts; context compaction consumes provider allowance. Следите за расходом и останавливайте агентов по порогам контекста и подписки. Сравнивайте треды Claude Code, Codex и OpenCode; нужны аккаунты провайдеров, сжатие расходует их лимит.",
+  "icon": {
+    "url": "./icons/token-limiter-d53b13d9.png"
+  },
+  "screenshots": [
+    "./screenshots/token-limiter/overview.jpg",
+    "./screenshots/token-limiter/threads.jpg",
+    "./screenshots/token-limiter/settings.jpg"
+  ],
+  "overview": "./overview/token-limiter.md",
+  "tags": [
+    "token-usage",
+    "context",
+    "quota",
+    "claude-code",
+    "codex",
+    "opencode",
+    "thread-statistics"
+  ],
+  "author": {
+    "name": "Iurii Kononov",
+    "github": "yknnv",
+    "url": "https://github.com/yknnv"
+  },
+  "category": "token-usage-and-limits",
+  "secondaryCategories": [
+    "thread-management"
+  ],
+  "source": {
+    "git": {
+      "url": "https://github.com/yknnv/BBTokenLimiter.git",
+      "range": "^0.5.2"
+    }
+  }
+}
