@@ -1,0 +1,37 @@
+{
+  "id": "bb-pals",
+  "displayName": "Pals",
+  "description": "Persistent named AI assistants with SOP, curated memory, SQLite routines, and L0–L3 controlled autonomy.",
+  "icon": "Bot",
+  "tags": [
+    "pals",
+    "ai-assistants",
+    "ai-agents",
+    "autonomy",
+    "codex",
+    "claude-code"
+  ],
+  "author": {
+    "name": "Sergey Dreyzin",
+    "github": "serjdrej",
+    "url": "https://github.com/serjdrej"
+  },
+  "source": {
+    "git": {
+      "url": "https://github.com/serjdrej/bb-pals.git",
+      "range": "^0.8.0"
+    }
+  },
+  "category": "agents-and-providers",
+  "secondaryCategories": [
+    "tasks-and-workflows",
+    "memory-and-context",
+    "notifications"
+  ],
+  "screenshots": [
+    "./screenshots/bb-pals/pals-studio-calm.png",
+    "./screenshots/bb-pals/pals-studio-active.png",
+    "./screenshots/bb-pals/pals-pulse-active.png"
+  ],
+  "overview": "./overview/bb-pals.md"
+}
