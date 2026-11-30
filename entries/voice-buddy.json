@@ -7,6 +7,7 @@
   },
   "screenshots": [
     "./screenshots/voice-buddy/voice-overlay.png",
+    "./screenshots/voice-buddy/mini-player.png",
     "./screenshots/voice-buddy/guided-setup.png"
   ],
   "overview": "./overview/voice-buddy.md",

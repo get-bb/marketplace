@@ -1,16 +1,16 @@
-Open a fullscreen voice overlay from any thread composer or press `Cmd/Ctrl+Shift+V` to hold spoken conversations with your BB agents while every turn stays saved in the thread timeline.
+Open a fullscreen voice overlay or draggable floating mini player from any thread composer (`Cmd/Ctrl+Shift+V`) to hold real-time spoken conversations with your BB agents while every turn stays saved in the thread timeline.
 
 ## What you get
 
-- **Composer button and keyboard shortcut:** Launch the voice overlay from any thread or new-thread composer, or press `Cmd/Ctrl+Shift+V` (`M` toggles mute, `Space` talks in push-to-talk mode, `Esc` closes).
-- **Reactive audio orb and live captions:** Visualizes microphone input and assistant speech frequencies in real time, strips fenced code blocks and markdown tables from spoken audio, and shows live transcripts.
-- **Hands-free VAD and barge-in interruption:** Speak naturally without holding a button, or interrupt assistant playback mid-sentence.
-- **Non-blocking background BB delegation:** In Gemini Live Hybrid mode, tasks taking longer than 3.5 seconds automatically move to a background status pill showing live tool activity (`[Open thread]` and `[Stop]`) while you keep talking.
+- **Composer button and floating mini player:** Launch fullscreen from any thread or new-thread composer, or click **Mini** / **Minimize to thread** to keep talking through a compact Liquid Glass floating widget while reading diffs and browsing code.
+- **WebGL 3D iridescent audio orb:** Real-time GPU-rendered orb with smoothly drifting hues, audio-reactive wave ripples, and a synced compact 52px WebGL orb inside the mini player. Optional live captions stay hidden by default and toggle on in one click.
+- **Hands-free VAD and barge-in interruption:** Switch cleanly between Hands-Free and Push-to-Talk, speak naturally without holding a button, or interrupt assistant playback mid-sentence.
+- **Non-blocking background BB delegation:** In Gemini Live Hybrid mode, tasks taking longer than 3.5 seconds automatically move to a background status pill showing live tool activity (`Open thread` and `Stop`) while you keep talking.
 
 ## Voice engines
 
 - **Instant Zero-Config:** Works right after install with BB built-in speech-to-text and browser Web Speech synthesis, requiring no API keys.
-- **Gemini Live Hybrid:** Connects to Google Gemini Live (~0.4s native speech-to-speech) and delegates repository, terminal, and MCP work to your BB thread agent, announcing results politely at a turn boundary.
+- **Gemini Live Hybrid:** Connects to Google Gemini Live (~0.4s native speech-to-speech) with sliding context window compression, session resumption rollover for long sessions, client-side silence gating, and background BB thread delegation.
 - **Studio Cascade:** Talks directly to your thread's active model (Claude, Codex, Gemini, or any BB provider) with streaming speech-to-text and text-to-speech from OpenAI, ElevenLabs, Yandex SpeechKit v3, Google Cloud Chirp 3 HD, or a custom mix.
 
 ## Guided setup
