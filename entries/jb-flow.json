@@ -1,7 +1,7 @@
 {
   "id": "jb-flow",
-  "displayName": "JB Flow",
-  "description": "Puts the agent threads that need you at the top, and keeps the rest out of the way until they do. A Triage sidebar ranks what to do next in Now: what's blocked on you, threads you mark as Focus, and deadlines coming up, above numbered lanes you move between with one key. Workspace tabs group projects, threads and tools by area of work. ⌘K searches threads, messages and PRs, and Tab on a result replies to it, snoozes, moves or archives it. Agents call wait_for_ci and end their turn instead of polling GitHub, and are messaged when checks finish or a review arrives. PR and CI features need the GitHub CLI.",
+  "displayName": "Your Move",
+  "description": "See which agent needs your answer. Pick a numbered reply and jump to the next waiting thread.",
   "icon": "TimeSchedule",
   "tags": [
     "triage",
@@ -28,11 +28,15 @@
     }
   },
   "screenshots": [
+    "./screenshots/jb-flow/decision.png",
     "./screenshots/jb-flow/triage.png",
     "./screenshots/jb-flow/palette.png",
     "./screenshots/jb-flow/workspaces.png",
     "./screenshots/jb-flow/home.png",
     "./screenshots/jb-flow/settings.png"
   ],
-  "overview": "./overview/jb-flow.md"
+  "overview": "./overview/jb-flow.md",
+  "secondaryCategories": [
+    "tasks-and-workflows"
+  ]
 }
