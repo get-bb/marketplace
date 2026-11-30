@@ -2,7 +2,7 @@
 
 BB registers this repository as the reserved `bb-community` marketplace.
 Plugin authors list a plugin themselves: they add a GitHub topic or an npm keyword and publish a release.
-A crawler finds these plugins every 30 minutes.
+A crawler finds these plugins, usually within a few hours of a release.
 
 **Listings are not reviewed by BB.**
 Review a plugin's source before you install it.

@@ -1,0 +1,35 @@
+name: Close new entry PRs
+# New plugins list themselves (see README "Get listed"), so a pull request
+# that adds a file under entries/ is closed with the publishing steps.
+# pull_request_target runs with the base branch's code and never checks out
+# the pull request, so it is safe for forks.
+on:
+  pull_request_target:
+    types: [opened, reopened, synchronize]
+permissions:
+  contents: read
+  pull-requests: write
+jobs:
+  close:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: .github/entry-pr-closed.md
+          sparse-checkout-cone-mode: false
+      - name: Close if the pull request adds an entry
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+          PR: ${{ github.event.pull_request.number }}
+          AUTHOR: ${{ github.event.pull_request.user.login }}
+        run: |
+          added=$(gh api --paginate "repos/$REPO/pulls/$PR/files?per_page=100" \
+            --jq '.[] | select((.status == "added" or .status == "renamed") and (.filename | test("^entries/[^/]+\\.json$"))) | .filename')
+          if [ -z "$added" ]; then echo "No new entries."; exit 0; fi
+          role=$(gh api "repos/$REPO/collaborators/$AUTHOR/permission" --jq .role_name 2>/dev/null || echo none)
+          if [ "$role" = admin ] || [ "$role" = maintain ]; then
+            echo "$AUTHOR is a $role; leaving the pull request open."; exit 0
+          fi
+          echo "Closing #$PR, which adds: $added"
+          gh pr close "$PR" -R "$REPO" --comment "$(cat .github/entry-pr-closed.md)"

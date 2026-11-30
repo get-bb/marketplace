@@ -17,10 +17,12 @@ import { fileURLToPath, pathToFileURL } from "node:url";
 export const README_URL = "https://github.com/get-bb/marketplace#readme";
 
 export const NEW_ENTRY_MESSAGE = `This repository no longer accepts new marketplace entries by pull request.
-bb now lists plugins automatically from their own repository or npm package:
+bb now lists plugins automatically from their own repository or npm package.
+Guide: https://getbb.app/marketplace/publish
 
-1. In the plugin's package.json, add "bbMarketplace" with a "category" from
-   marketplace.base.json, for example:
+
+1. In the plugin's package.json, add "bbMarketplace". A "category" from
+   marketplace.base.json is optional but recommended, for example:
      "bbMarketplace": { "category": "utilities", "screenshots": ["./screenshots/overview.png"] }
    Put a long description in PLUGIN_OVERVIEW.md beside package.json.
 2. Opt in and release:
@@ -30,7 +32,7 @@ bb now lists plugins automatically from their own repository or npm package:
      .bb/plugins.json.
    - npm: add "bb-plugin" to "keywords" and run npm publish. List the overview,
      icon, and screenshots in "files".
-3. The crawler lists the plugin within 30 minutes. Its verdict is in
+3. The crawler picks up the release, usually within a few hours. Its verdict is in
    https://getbb.app/marketplace/v1/index/v1/report.json
 
 Authors of existing entries can update their listing the same way: a release
