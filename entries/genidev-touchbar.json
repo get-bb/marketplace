@@ -1,7 +1,7 @@
 {
   "id": "genidev-touchbar",
   "displayName": "Notch Bar",
-  "description": "A strip around the MacBook camera notch that shows your agents' plans at a glance: projects in work and tasks done out of planned. Hover it for a panel with each thread's current task, a task track and thread icons. Needs a MacBook with a notch and a small companion app that the plugin builds and installs.",
+  "description": "A progress ring around the MacBook camera notch that fills as your agents complete tasks. Hover to see exact counts, the current task for each thread and its progress. Requires a MacBook with a notch and the companion app installed by the plugin.",
   "icon": "ChartPie",
   "category": "tasks-and-workflows",
   "tags": [
