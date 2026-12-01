@@ -1,0 +1,21 @@
+{
+  "id": "machine-resources",
+  "displayName": "Machine Resources",
+  "description": "See the CPU, memory, swap and disk load of the machine a thread runs on, right in its thread context card. A donut chart gives every CPU core its own arc, filled with that core's busy percent, and shows the average across cores in the center. Progress bars report RAM, swap and the checkout's disk in used and total bytes. A line lists by title the threads running a turn on that machine, next to the count of open threads. Figures refresh every two seconds while the tab is visible. Needs the thread context card experiment and a connected BB host daemon on Linux or macOS.",
+  "icon": "Gauge",
+  "screenshots": ["./screenshots/machine-resources/card.png"],
+  "overview": "./overview/machine-resources.md",
+  "tags": ["monitoring", "cpu", "memory", "swap", "disk", "system-resources", "thread-context-card"],
+  "author": {
+    "name": "romandots",
+    "github": "romandots",
+    "url": "https://github.com/romandots"
+  },
+  "category": "thread-content",
+  "source": {
+    "git": {
+      "url": "https://github.com/romandots/bb-plugin-machine-resources.git",
+      "range": "^0.1.3"
+    }
+  }
+}
