@@ -11,7 +11,7 @@
   "source": {
     "git": {
       "url": "https://github.com/neoromantic/bb-plugin-responsibilities.git",
-      "range": "^0.3.0"
+      "ref": "v0.4.0"
     }
   },
   "overview": "./overview/responsibilities.md",
