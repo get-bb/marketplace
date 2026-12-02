@@ -5,7 +5,7 @@ Find the BB threads that need you: failures, questions and unread results, inclu
 
 *Synthetic example data in BB 0.47.1. The gallery shows marks and the child composer, followed by Compact warm theme in dark and light modes. Provider icons and the working spinner are BB’s own.*
 
-Filter by **Working**, **Needs you**, **Quiet** or **Managers**. Manager highlighting is optional and uses your own JSON file. **New child thread** opens BB’s composer under the selected thread with **Full Access** selected initially; it preserves any permission mode you choose before sending.
+Filter by **Recent**, **Working**, **Needs you**, **Quiet** or **Managers**. **Recent** shows threads active in the last 48 hours, topped up to at least 14 with the most recently active older threads. Both limits are configurable. Pinned threads and their descendants stay visible and do not count toward Recent. Manager highlighting is optional and uses your own JSON file. **New child thread** opens BB’s composer under the selected thread with **Full Access** selected initially; it preserves any permission mode you choose before sending.
 
 Collapsed parents also show counts of descendants working, waiting for you or failed. Zero counts stay hidden.
 
@@ -13,4 +13,4 @@ Turn on **Compact warm theme** in the plugin settings for warm light/dark colors
 
 Results count as seen when open in a visible, focused window. Responsibilities stores attention/seen timestamps in local SQLite without changing BB’s native read state. It can also supply unread-result columns to the optional [Subthread Columns](https://github.com/neoromantic/bb-plugin-subthread-columns) plugin.
 
-Requires BB 0.47.1 / SDK 0.6.79 or later, the standard sidebar and full plugin trust. Experimental APIs and sidebar integration may change. Install `git:https://github.com/neoromantic/bb-plugin-responsibilities.git@v0.2.0` in BB. No external service or management registry is required. Adds no telemetry; BB and your chosen provider have their own data handling and access requirements. [README](https://github.com/neoromantic/bb-plugin-responsibilities/blob/8e190fd1e90ff0c6fe5737e76dd381925124a38d/README.md) · [Migration reference](https://github.com/neoromantic/bb-plugin-subthread-columns/blob/main/MIGRATION.md).
+Requires BB 0.47.1 / SDK 0.6.79 or later, the standard sidebar and full plugin trust. Experimental APIs and sidebar integration may change. Install `git:https://github.com/neoromantic/bb-plugin-responsibilities.git@v0.3.0` in BB. No external service or management registry is required. Adds no telemetry; BB and your chosen provider have their own data handling and access requirements. [README](https://github.com/neoromantic/bb-plugin-responsibilities/blob/v0.3.0/README.md) · [Migration reference](https://github.com/neoromantic/bb-plugin-subthread-columns/blob/main/MIGRATION.md).
