@@ -1,7 +1,7 @@
 ## What you get
 
-- **A strip around the notch.** A thin black strip hugs the MacBook camera notch on top of any app: a small robot and the number of projects in work on the left, a ring with the overall share of done tasks and the count such as `25/41` on the right. The robot thinks, asks, cheers, gets upset or sleeps with the state of the work.
-- **A panel on hover.** One row per thread with a plan: the project icon, the task in work and how long it has run, the total work time and a track of coloured blocks, one per task (done, in progress, in review, queued, failed). Filters `All`, `Working` and `Paused`.
+- **A strip around the notch.** A thin black strip hugs the MacBook camera notch on top of any app: a small robot on the left and a ring on the right that fills as tasks are completed across all plans. The mascot moves while tasks remain and rests when they are all finished.
+- **A panel on hover.** See how many tasks remain and how many projects are active. Each thread with a plan has a row: the project icon, the task in work and how long it has run, the total work time and a track of coloured blocks, one per task (done, in progress, in review, queued, failed). Filters `All`, `Working` and `Paused`.
 - **Tasks by queue.** Click a row to see its queues and tickets with time and executor, and the estimated time left. The arrow or "Open thread" opens the thread in bb.
 - **Messages at the notch.** When a thread finishes, fails or waits for your answer, the strip grows into a short message for a few seconds, with an optional sound.
 - **Quiet when idle.** No thread with a plan, no strip. Collapsed, the app uses well under 1% CPU.
