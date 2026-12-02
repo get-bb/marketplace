@@ -1,6 +1,6 @@
 {
   "id": "jb-flow",
-  "displayName": "Your Move",
+  "displayName": "JB Flow",
   "description": "See which agent needs your answer. Pick a numbered reply and jump to the next waiting thread.",
   "icon": "TimeSchedule",
   "tags": [
