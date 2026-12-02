@@ -2,12 +2,11 @@
 
 Open **Now** in the Triage sidebar to see which thread needs a decision. In a thread with a numbered question, **Your next move** shows the answers. Click one to send it. **Next in Now** takes you straight to the next thread waiting in the same workspace. Once there are no more, the composer says **You’re all caught up.**
 
-Start in **All** to use this across projects. With **Settings → Appearance → Thread list** on **Automatic**, installing Your Move selects the Triage sidebar. You can select a thread list there yourself.
-
-Previously published as **JB Flow**. The install command is `bb plugin install jb-flow`, and existing workspaces and settings carry over.
+Start in **All** to use this across projects. With **Settings → Appearance → Thread list** on **Automatic**, installing JB Flow selects the Triage sidebar. You can select a thread list there yourself.
 
 ## Other ways to catch up
 
+- **Last updated** shows the workspace's threads in one list, newest update first. Switch back to **Triage** for your grouped view.
 - **Catch up** shows unread threads one at a time with their live conversation. Reply, keep an update unread or snooze it until later.
 - **Workspaces** group projects, threads and tools. The command palette searches threads, messages and pull requests within the selected workspace.
 - **Focus and due dates** keep a time-sensitive thread in Now. The agent can call `set_thread_due` or use `snooze_thread` for a reminder.
