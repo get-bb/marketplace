@@ -14,6 +14,7 @@ permissions:
   contents: read
 jobs:
   publish:
+    if: github.repository == 'get-bb/marketplace'
     runs-on: ubuntu-latest
     environment: production
     timeout-minutes: 30
