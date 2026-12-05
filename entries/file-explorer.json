@@ -22,7 +22,8 @@
   "category": "file-viewers-and-editors",
   "screenshots": [
     "./screenshots/file-explorer/tree-view.png",
-    "./screenshots/file-explorer/search-results.png"
+    "./screenshots/file-explorer/search-results.png",
+    "./screenshots/file-explorer/search-tree.png"
   ],
   "source": {
     "git": {
