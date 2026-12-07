@@ -1,7 +1,7 @@
 {
   "id": "solo-factor",
   "displayName": "Solo Factor",
-  "description": "Run each ticket through plan review, build, code review and ship with independent agents, and get asked only for product decisions. Tickets are built in: a Backlog by category and priority and a Board of swimlanes, where tickets that would collide share a lane and run in order while other lanes run beside them. One inbox holds every decision and every screen change you must try before it ships, with a before and after image. Standing agents plan the work, watch real usage and improve the pipeline, and each role runs on the model you pick, with a backup model for when a usage limit runs out. Scripts installed in your repository refuse to ship a commit no review covers and merge one branch at a time on green CI. Needs a Git project, the agent CLIs you choose, and a second Git repository for tickets and plans, which setup creates; merging needs a GitHub remote and the gh CLI.",
+  "description": "Run each ticket through plan review, build, code review and ship with independent agents, and get asked only for product decisions. Tickets are built in: a Backlog by category and priority and a Board of swimlanes, where everything that can run does, highest priority first, and a ticket that would collide with another waits for it. One inbox holds every decision and every screen change you must judge before it ships, with a before and after image. Standing agents plan the work, watch real usage and improve the pipeline, and each role runs on the model you pick, with a backup model for when a usage limit runs out. New stages start only while your machine has memory free, a shipped ticket can show what it cost from a command you supply, and a header meter shows free memory and disk (macOS). Scripts installed in your repository refuse to ship a commit no review covers and merge one branch at a time on green CI. Needs a Git project, the agent CLIs you choose, and a second Git repository for tickets and plans, which setup creates; merging needs a GitHub remote and the gh CLI.",
   "icon": {
     "url": "./icons/solo-factor-509cd14f.svg"
   },
@@ -36,7 +36,7 @@
   "source": {
     "git": {
       "url": "https://github.com/gmemmanuel/solo-factor.git",
-      "range": "^0.4.0"
+      "range": ">=0.5.0 <1.0.0"
     }
   }
 }
