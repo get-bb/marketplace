@@ -6,7 +6,7 @@ Your Claude Code and Codex limits wherever you look in bb, each coloured by whet
 - **Sidebar icon.** Two rings (5-hour outside, weekly inside) or one ring for the worst window.
 - **Band above the composer.** One row of bars while all is calm. When a window will run out before its reset or the context passes 80%, a headline, an auto-compact switch and a Compact button join it. Expanded, it lists every window with a pace note («At this pace lasts to reset – about 8% left»), the context breakdown, the other providers and the token totals.
 - **Floating widget.** Optional panel at the right edge: big numbers or one line per provider. Folds into a round badge.
-- **Limits card.** The header and the sidebar icon open a card with every provider's windows, one tab per host: rows with bars, or big numbers. Each has refresh and settings buttons.
+- **Limits card.** The header and the sidebar icon open a card with every provider's windows, one tab per host: rows with bars, or big numbers. Refresh, style and settings buttons.
 - **Codex reset credits.** When Codex grants credits that reset its limits, the limits card and the band show how many are left and redeem one only after you confirm.
 - **Context card.** On the desktop, the thread context card shows the fill in tokens, the breakdown, Compact and the thread's auto-compact mode.
 
