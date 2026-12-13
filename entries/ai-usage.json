@@ -1,7 +1,7 @@
 {
   "id": "ai-usage",
   "displayName": "AI Usage",
-  "description": "See what your team's Claude Code, Codex and Grok subscriptions have left, when each runs out at the current pace, which machine used it, and what the subscriptions cost a month. Installs the open-source ai-usage collector when it is missing. macOS and Linux.",
+  "description": "See what your team's Claude Code, Codex, Grok and Antigravity subscriptions have left, when each runs out at the current pace, which machine used it, and what known subscriptions cost a month. Installs the open-source ai-usage collector when it is missing. macOS and Linux.",
   "icon": {
     "url": "./icons/ai-usage-bc067434.svg"
   },
