@@ -23,7 +23,8 @@
     "claude-code",
     "codex",
     "widgets",
-    "header"
+    "header",
+    "account-pool"
   ],
   "author": {
     "name": "Alex Ponomar",
