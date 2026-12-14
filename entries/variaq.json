@@ -11,14 +11,14 @@
     "campaigns"
   ],
   "author": {
-    "name": "Aaron Phifer",
+    "name": "Pherrite Labs",
     "github": "aaronphifer",
-    "url": "https://github.com/aaronphifer"
+    "url": "https://github.com/pherritelabs"
   },
   "category": "command-line",
   "source": {
     "git": {
-      "url": "https://github.com/aaronphifer/bb-plugin-variaq.git",
+      "url": "https://github.com/pherritelabs/bb-plugin-variaq.git",
       "range": "^0.6.1"
     }
   },
