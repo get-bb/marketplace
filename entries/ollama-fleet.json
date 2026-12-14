@@ -10,14 +10,14 @@
     "observability"
   ],
   "author": {
-    "name": "Aaron Phifer",
+    "name": "Pherrite Labs",
     "github": "aaronphifer",
-    "url": "https://github.com/aaronphifer"
+    "url": "https://github.com/pherritelabs"
   },
   "category": "agents-and-providers",
   "source": {
     "git": {
-      "url": "https://github.com/aaronphifer/bb-plugin-ollama-fleet.git",
+      "url": "https://github.com/pherritelabs/bb-plugin-ollama-fleet.git",
       "range": "^0.6.0"
     }
   },
