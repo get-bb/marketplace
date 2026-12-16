@@ -9,7 +9,7 @@ Your Claude Code and Codex limits wherever you look in bb, each coloured by whet
 - **Limits card.** The header and the sidebar icon open a card with every provider's windows, one tab per host: rows with bars, or big numbers. Refresh, style and settings buttons.
 - **Codex reset credits.** When Codex grants credits that reset its limits, the limits card and the band show how many are left and redeem one only after you confirm.
 - **Context card.** On the desktop, the thread context card shows the fill in tokens, the breakdown, Compact and the thread's auto-compact mode.
-- **Tokens.** A card tab and a home page widget (can be turned off): tokens of bb threads for All, 30d, 7d or Today with input, output and cache share, a daily heatmap coloured by provider and a table per agent with its plan.
+- **Tokens.** A home page widget under the composer (can be turned off): tokens of bb threads for All, 30d, 7d or Today with input, output and cache share, a daily heatmap coloured by provider and a table per agent with its plan.
 
 Every indicator shows the share left (default) or the share used, by one setting. A section «How it looks» on the settings page draws each widget live in the styles you choose.
 
