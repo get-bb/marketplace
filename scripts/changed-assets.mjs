@@ -5,10 +5,9 @@
 //   node scripts/changed-assets.mjs icons
 //   node scripts/changed-assets.mjs screenshots
 //
-// R2's ETag for a single-part object is the MD5 of its bytes, and getbb.app
-// serves it unchanged, so a matching ETag means the object already has this
-// content. Every other answer (missing, error, timeout, a multipart ETag)
-// counts as changed: the worst case is an upload that was not needed.
+// The publisher lists R2 directly: getbb.app can answer with a static
+// asset whose ETag differs from the bucket's single-part MD5. Local runs
+// without Cloudflare credentials and custom origins use HEAD as before.
 //
 // Environment:
 //   MARKETPLACE_ASSET_BASE_URL  where the bucket root is served; defaults to
@@ -63,12 +62,35 @@ async function isPublished(url, md5, fetchImpl) {
   }
 }
 
+async function bucketEtags({ accountId, token, prefix }, fetchImpl) {
+  const url = new URL(
+    `https://api.cloudflare.com/client/v4/accounts/${accountId}/r2/buckets/bb-marketplace/objects`,
+  );
+  url.searchParams.set("prefix", prefix);
+  url.searchParams.set("per_page", "1000");
+  const etags = new Map();
+  for (;;) {
+    const response = await fetchImpl(url, {
+      headers: { authorization: `Bearer ${token}` },
+      signal: AbortSignal.timeout(20_000),
+    });
+    if (!response.ok) throw new Error(`R2 list failed: HTTP ${response.status}`);
+    const page = await response.json();
+    if (!page.success || !Array.isArray(page.result)) throw new Error("Invalid R2 listing");
+    for (const { key, etag } of page.result) etags.set(key, etag);
+    const cursor = page.result_info?.cursor;
+    if (!cursor) return etags;
+    url.searchParams.set("cursor", cursor);
+  }
+}
+
 /** The assets whose published copy is missing or has other content. */
 export async function changedAssets(
   root,
   assets,
-  { baseUrl = DEFAULT_BASE_URL, fetchImpl = fetch } = {},
+  { baseUrl = DEFAULT_BASE_URL, fetchImpl = fetch, bucket } = {},
 ) {
+  const etags = bucket ? await bucketEtags(bucket, fetchImpl) : null;
   const base = baseUrl.endsWith("/") ? baseUrl : `${baseUrl}/`;
   const changed = new Array(assets.length).fill(false);
   let next = 0;
@@ -80,6 +102,10 @@ export async function changedAssets(
       const md5 = createHash("md5")
         .update(readFileSync(join(root, file)))
         .digest("hex");
+      if (etags) {
+        changed[index] = etags.get(key) !== md5;
+        continue;
+      }
       const url = base + key.split("/").map(encodeURIComponent).join("/");
       changed[index] = !(await isPublished(url, md5, fetchImpl));
     }
@@ -91,8 +117,12 @@ export async function changedAssets(
 if (import.meta.url === pathToFileURL(process.argv[1] ?? "").href) {
   const root = fileURLToPath(new URL("..", import.meta.url));
   const assets = listAssets(root, process.argv[2]);
+  const { CLOUDFLARE_ACCOUNT_ID: accountId, CLOUDFLARE_API_TOKEN: token,
+    MARKETPLACE_ASSET_BASE_URL: baseUrl } = process.env;
+  const prefix = process.argv[2] === "icons" ? "icons/" : "v2/screenshots/";
   const changed = await changedAssets(root, assets, {
-    baseUrl: process.env.MARKETPLACE_ASSET_BASE_URL || DEFAULT_BASE_URL,
+    baseUrl: baseUrl || DEFAULT_BASE_URL,
+    bucket: !baseUrl && accountId && token ? { accountId, token, prefix } : undefined,
   });
   console.error(
     `${changed.length} of ${assets.length} ${process.argv[2]} need an upload.`,
