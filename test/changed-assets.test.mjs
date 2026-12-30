@@ -132,3 +132,37 @@ test("every asset counts as changed when the published site is unreachable", asy
     rmSync(root, { recursive: true, force: true });
   }
 });
+
+test("publishing compares all R2 pages, not the public static asset ETag", async () => {
+  const root = fixtureRoot({
+    "icons/edited.svg": "new",
+    "icons/missing.svg": "missing",
+    "icons/same.svg": "same",
+  });
+  try {
+    const bucket = { accountId: "account", token: "test", prefix: "icons/" };
+    const changed = await changedAssets(root, listAssets(root, "icons"), {
+      bucket,
+      fetchImpl: async (url, options) => {
+        assert.equal(url.origin, "https://api.cloudflare.com");
+        assert.equal(url.searchParams.get("prefix"), "icons/");
+        assert.equal(options.headers.authorization, "Bearer test");
+        const second = url.searchParams.get("cursor") === "next";
+        return Response.json({
+          success: true,
+          result: second
+            ? [{ key: "icons/same.svg", etag: md5("same") }]
+            : [{ key: "icons/edited.svg", etag: md5("old") }],
+          result_info: second ? {} : { cursor: "next" },
+        });
+      },
+    });
+    assert.deepEqual(changed.map(({ file }) => file), ["icons/edited.svg", "icons/missing.svg"]);
+    await assert.rejects(changedAssets(root, listAssets(root, "icons"), {
+      bucket,
+      fetchImpl: async () => new Response(null, { status: 503 }),
+    }), /R2 list failed/);
+  } finally {
+    rmSync(root, { recursive: true, force: true });
+  }
+});
