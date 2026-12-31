@@ -32,7 +32,7 @@
   "source": {
     "git": {
       "url": "https://github.com/ichinya/bb-project-space.git",
-      "range": "^0.2.0"
+      "range": ">=0.2.0"
     }
   }
 }
